@@ -23,3 +23,6 @@ Video walkthrough (5-7 minutos) — Presentación del análisis, los resultados 
 ## Objetivo
 
 Demostrar la capacidad de trabajar con datos utilizando SQL, desarrollar consultas para obtener información relevante, identificar oportunidades de mejora e interpretar los resultados para convertirlos en información útil para la toma de decisiones.
+
+# Prueba-de-conocimientos
+Un ejercicio que pone a prueba mis conocimientos de SQL, métricas, dashboard y trabajo con IA.
