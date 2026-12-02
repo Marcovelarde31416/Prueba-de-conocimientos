@@ -1,0 +1,565 @@
+id,event_id,vehicle_id,severity,status,created_at,acknowledged_by,acknowledged_at,resolved_by,resolved_at,resolved_reason
+1,2,49,critical,resolved,2026-09-01 07:44:07,operator-7,2026-09-01 08:02:07,operator-1,2026-09-01 11:11:07,Enviada patrulla
+2,5,24,critical,pending,2026-09-01 01:42:22,,,,,
+3,6,41,low,resolved,2026-09-01 18:21:00,operator-2,2026-09-01 19:04:00,operator-8,2026-09-01 20:43:00,Enviada patrulla
+4,10,34,low,resolved,2026-09-01 10:10:28,operator-2,2026-09-01 11:00:28,operator-8,2026-09-01 14:19:28,Falsa alarma
+5,13,8,low,resolved,2026-09-01 10:28:40,operator-4,2026-09-01 10:52:40,operator-2,2026-09-01 11:21:40,Chofer confirmo todo OK
+6,20,29,critical,resolved,2026-09-01 08:02:58,operator-2,2026-09-01 08:54:58,operator-3,2026-09-01 11:12:58,Falsa alarma
+7,21,15,medium,resolved,2026-09-01 14:50:42,operator-7,2026-09-01 15:12:42,operator-1,2026-09-01 17:14:42,Reporte generado
+8,27,25,critical,resolved,2026-09-01 11:11:15,operator-6,2026-09-01 11:30:15,operator-3,2026-09-01 14:37:15,Falsa alarma
+9,28,19,critical,resolved,2026-09-01 07:58:41,operator-4,2026-09-01 08:00:41,operator-2,2026-09-01 09:24:41,Falsa alarma
+10,31,50,high,pending,2026-09-01 07:03:33,,,,,
+11,32,3,high,pending,2026-09-01 11:39:56,,,,,
+12,33,32,medium,resolved,2026-09-01 18:04:02,operator-2,2026-09-01 18:11:02,operator-2,2026-09-01 20:43:02,Enviada patrulla
+13,34,40,low,resolved,2026-09-01 08:27:33,operator-8,2026-09-01 08:29:33,operator-1,2026-09-01 12:09:33,Chofer confirmo todo OK
+14,35,27,critical,pending,2026-09-01 12:26:35,,,,,
+15,36,44,medium,resolved,2026-09-01 20:30:12,operator-5,2026-09-01 20:44:12,operator-4,2026-09-01 22:14:12,Enviada patrulla
+16,37,6,low,acknowledged,2026-09-01 13:12:39,operator-1,2026-09-01 13:24:39,,,
+17,38,39,critical,resolved,2026-09-01 05:54:50,operator-3,2026-09-01 06:19:50,operator-2,2026-09-01 09:57:50,Chofer volvio a la ruta
+18,39,3,critical,pending,2026-09-02 08:41:59,,,,,
+19,41,5,critical,resolved,2026-09-02 07:21:11,operator-6,2026-09-02 07:42:11,operator-8,2026-09-02 11:29:11,Chofer confirmo todo OK
+20,42,14,medium,resolved,2026-09-02 11:43:11,operator-7,2026-09-02 11:56:11,operator-3,2026-09-02 14:22:11,Mantenimiento programado
+21,44,44,medium,acknowledged,2026-09-02 09:41:05,operator-6,2026-09-02 10:38:05,,,
+22,45,26,high,acknowledged,2026-09-02 12:03:30,operator-8,2026-09-02 13:23:30,,,
+23,52,19,high,pending,2026-09-02 06:48:23,,,,,
+24,53,17,high,acknowledged,2026-09-02 06:25:01,operator-1,2026-09-02 06:30:01,,,
+25,56,15,critical,acknowledged,2026-09-02 05:35:09,operator-3,2026-09-02 06:29:09,,,
+26,58,48,critical,resolved,2026-09-02 16:38:42,operator-5,2026-09-02 18:22:42,operator-3,2026-09-02 19:09:42,Chofer volvio a la ruta
+27,59,36,medium,resolved,2026-09-02 15:00:53,operator-6,2026-09-02 15:08:53,operator-7,2026-09-02 15:30:53,Enviada patrulla
+28,62,12,medium,resolved,2026-09-02 14:01:09,operator-2,2026-09-02 14:06:09,operator-1,2026-09-02 14:51:09,Falsa alarma
+29,63,31,critical,resolved,2026-09-02 15:01:10,operator-1,2026-09-02 16:47:10,operator-6,2026-09-02 17:23:10,Chofer volvio a la ruta
+30,65,20,critical,resolved,2026-09-02 11:31:21,operator-7,2026-09-02 13:03:21,operator-7,2026-09-02 13:33:21,Enviada patrulla
+31,67,23,medium,resolved,2026-09-02 07:33:29,operator-5,2026-09-02 11:33:29,operator-1,2026-09-02 14:49:29,Chofer volvio a la ruta
+32,72,14,critical,resolved,2026-09-02 15:57:53,operator-2,2026-09-02 16:05:53,operator-5,2026-09-02 19:44:53,Falsa alarma
+33,77,44,medium,resolved,2026-09-03 17:42:33,operator-5,2026-09-03 17:55:33,operator-6,2026-09-03 20:32:33,Enviada patrulla
+34,85,28,high,acknowledged,2026-09-03 16:09:08,operator-1,2026-09-05 09:09:08,,,
+35,87,6,low,resolved,2026-09-03 09:03:14,operator-6,2026-09-03 09:18:14,operator-3,2026-09-03 12:27:14,Chofer volvio a la ruta
+36,94,7,low,acknowledged,2026-09-03 17:02:40,operator-1,2026-09-04 21:02:40,,,
+37,95,35,medium,resolved,2026-09-03 09:47:24,operator-4,2026-09-05 05:47:24,operator-7,2026-09-05 09:06:24,Chofer volvio a la ruta
+38,97,41,medium,resolved,2026-09-03 17:15:15,operator-5,2026-09-03 18:10:15,operator-8,2026-09-03 22:09:15,Falsa alarma
+39,98,15,low,acknowledged,2026-09-03 17:54:38,operator-6,2026-09-03 17:59:38,,,
+40,99,16,low,acknowledged,2026-09-03 06:27:32,operator-6,2026-09-03 09:27:32,,,
+41,104,23,medium,resolved,2026-09-04 09:50:42,operator-1,2026-09-05 21:50:42,operator-5,2026-09-06 01:41:42,Enviada patrulla
+42,105,3,high,resolved,2026-09-04 19:09:32,operator-6,2026-09-04 19:33:32,operator-6,2026-09-04 21:05:32,Chofer volvio a la ruta
+43,108,41,high,resolved,2026-09-04 10:17:02,operator-8,2026-09-04 10:43:02,operator-5,2026-09-04 14:06:02,Chofer volvio a la ruta
+44,109,48,medium,resolved,2026-09-04 18:39:01,operator-1,2026-09-04 19:01:01,operator-2,2026-09-04 20:11:01,Reporte generado
+45,110,35,medium,resolved,2026-09-04 06:07:09,operator-6,2026-09-04 06:28:09,operator-2,2026-09-04 07:17:09,Enviada patrulla
+46,112,11,high,resolved,2026-09-04 06:21:24,operator-4,2026-09-04 06:31:24,operator-5,2026-09-04 09:16:24,Falsa alarma
+47,113,9,critical,pending,2026-09-04 17:33:54,,,,,
+48,117,12,low,resolved,2026-09-04 09:09:00,operator-1,2026-09-04 09:30:00,operator-8,2026-09-04 10:29:00,Chofer volvio a la ruta
+49,118,17,critical,resolved,2026-09-04 13:57:30,operator-6,2026-09-04 14:00:30,operator-7,2026-09-04 16:31:30,Enviada patrulla
+50,119,33,critical,resolved,2026-09-04 15:18:09,operator-8,2026-09-04 15:21:09,operator-8,2026-09-04 16:35:09,Enviada patrulla
+51,120,43,low,resolved,2026-09-04 07:54:50,operator-6,2026-09-04 08:14:50,operator-2,2026-09-04 11:20:50,Mantenimiento programado
+52,121,15,low,resolved,2026-09-04 13:22:44,operator-7,2026-09-04 13:31:44,operator-8,2026-09-04 14:00:44,Chofer volvio a la ruta
+53,122,44,medium,resolved,2026-09-04 21:38:14,operator-2,2026-09-04 22:03:14,operator-3,2026-09-05 01:18:14,Reporte generado
+54,123,43,medium,resolved,2026-09-04 11:22:29,operator-5,2026-09-04 11:51:29,operator-6,2026-09-04 14:54:29,Falsa alarma
+55,124,34,medium,resolved,2026-09-04 19:08:37,operator-6,2026-09-04 19:20:37,operator-2,2026-09-04 21:20:37,Mantenimiento programado
+56,125,16,medium,resolved,2026-09-04 14:15:41,operator-8,2026-09-04 14:39:41,operator-2,2026-09-04 15:04:41,Chofer volvio a la ruta
+57,128,19,medium,resolved,2026-09-04 07:46:08,operator-7,2026-09-04 08:13:08,operator-2,2026-09-04 08:51:08,Chofer volvio a la ruta
+58,130,46,critical,resolved,2026-09-04 16:48:46,operator-7,2026-09-04 16:51:46,operator-6,2026-09-04 20:12:46,Falsa alarma
+59,132,34,medium,resolved,2026-09-04 08:07:27,operator-7,2026-09-04 08:34:27,operator-5,2026-09-04 11:46:27,Enviada patrulla
+60,133,48,medium,resolved,2026-09-04 10:03:33,operator-4,2026-09-04 10:27:33,operator-1,2026-09-04 11:33:33,Chofer volvio a la ruta
+61,134,29,high,resolved,2026-09-04 14:04:59,operator-8,2026-09-04 14:18:59,operator-3,2026-09-04 15:30:59,Falsa alarma
+62,135,35,medium,resolved,2026-09-04 13:49:51,operator-4,2026-09-04 14:00:51,operator-5,2026-09-04 15:28:51,Chofer confirmo todo OK
+63,137,15,medium,resolved,2026-09-04 08:13:28,operator-1,2026-09-04 08:34:28,operator-4,2026-09-04 10:04:28,Enviada patrulla
+64,144,33,low,resolved,2026-09-05 08:04:23,operator-4,2026-09-05 08:19:23,operator-3,2026-09-05 10:10:23,Mantenimiento programado
+65,147,45,high,resolved,2026-09-05 19:05:06,operator-1,2026-09-05 19:10:06,operator-6,2026-09-05 22:53:06,Enviada patrulla
+66,148,45,low,resolved,2026-09-05 22:37:21,operator-2,2026-09-06 00:20:21,operator-6,2026-09-06 02:05:21,Mantenimiento programado
+67,149,48,critical,resolved,2026-09-05 08:07:53,operator-6,2026-09-05 08:34:53,operator-7,2026-09-05 09:26:53,Mantenimiento programado
+68,150,15,medium,resolved,2026-09-05 06:29:00,operator-3,2026-09-05 06:37:00,operator-5,2026-09-05 09:08:00,Falsa alarma
+69,151,14,medium,pending,2026-09-05 14:01:26,,,,,
+70,152,35,medium,resolved,2026-09-05 01:58:23,operator-2,2026-09-05 02:04:23,operator-8,2026-09-05 04:58:23,Falsa alarma
+71,153,3,medium,resolved,2026-09-05 06:11:53,operator-3,2026-09-05 06:21:53,operator-5,2026-09-05 06:39:53,Reporte generado
+72,154,45,high,resolved,2026-09-05 11:17:59,operator-2,2026-09-05 11:26:59,operator-6,2026-09-05 12:50:59,Chofer confirmo todo OK
+73,155,10,low,resolved,2026-09-05 19:03:49,operator-3,2026-09-05 19:33:49,operator-2,2026-09-05 20:54:49,Falsa alarma
+74,156,22,medium,resolved,2026-09-05 10:57:14,operator-5,2026-09-05 11:12:14,operator-5,2026-09-05 14:55:14,Falsa alarma
+75,157,29,low,resolved,2026-09-05 07:52:28,operator-1,2026-09-05 08:15:28,operator-6,2026-09-05 12:02:28,Mantenimiento programado
+76,159,2,high,acknowledged,2026-09-05 19:34:06,operator-3,2026-09-05 22:34:06,,,
+77,165,12,high,resolved,2026-09-05 10:31:51,operator-7,2026-09-05 10:54:51,operator-5,2026-09-05 13:49:51,Chofer volvio a la ruta
+78,166,3,critical,resolved,2026-09-05 18:55:40,operator-5,2026-09-05 19:10:40,operator-7,2026-09-05 21:58:40,Chofer confirmo todo OK
+79,167,23,critical,resolved,2026-09-05 14:01:36,operator-7,2026-09-05 14:21:36,operator-1,2026-09-05 16:40:36,Chofer volvio a la ruta
+80,168,18,high,resolved,2026-09-05 12:00:03,operator-1,2026-09-05 12:12:03,operator-6,2026-09-05 15:10:03,Reporte generado
+81,169,3,critical,resolved,2026-09-05 09:26:16,operator-8,2026-09-05 09:54:16,operator-1,2026-09-05 13:32:16,Reporte generado
+82,170,30,medium,pending,2026-09-05 08:46:34,,,,,
+83,171,23,high,resolved,2026-09-05 02:57:35,operator-4,2026-09-05 03:03:35,operator-2,2026-09-05 06:28:35,Mantenimiento programado
+84,173,28,medium,resolved,2026-09-05 08:02:44,operator-8,2026-09-05 08:31:44,operator-5,2026-09-05 09:59:44,Chofer confirmo todo OK
+85,174,48,medium,resolved,2026-09-05 12:10:42,operator-6,2026-09-05 12:28:42,operator-2,2026-09-05 16:27:42,Chofer volvio a la ruta
+86,175,23,low,resolved,2026-09-05 10:35:43,operator-1,2026-09-05 10:44:43,operator-8,2026-09-05 11:44:43,Chofer volvio a la ruta
+87,177,29,low,resolved,2026-09-06 09:40:27,operator-4,2026-09-06 09:46:27,operator-3,2026-09-06 11:39:27,Reporte generado
+88,180,45,critical,resolved,2026-09-06 08:37:29,operator-4,2026-09-06 09:06:29,operator-2,2026-09-06 11:10:29,Mantenimiento programado
+89,183,49,medium,resolved,2026-09-06 09:42:34,operator-8,2026-09-06 10:04:34,operator-2,2026-09-06 12:54:34,Chofer volvio a la ruta
+90,189,26,low,resolved,2026-09-06 07:47:18,operator-5,2026-09-06 09:22:18,operator-5,2026-09-06 10:15:18,Mantenimiento programado
+91,193,8,high,pending,2026-09-06 11:28:27,,,,,
+92,194,28,low,acknowledged,2026-09-06 15:05:37,operator-2,2026-09-06 15:10:37,,,
+93,196,22,low,resolved,2026-09-06 06:27:55,operator-8,2026-09-06 06:51:55,operator-4,2026-09-06 09:46:55,Mantenimiento programado
+94,200,31,high,resolved,2026-09-06 11:54:29,operator-4,2026-09-06 12:24:29,operator-4,2026-09-06 15:31:29,Reporte generado
+95,202,19,low,resolved,2026-09-06 16:44:39,operator-5,2026-09-06 17:13:39,operator-4,2026-09-06 17:53:39,Mantenimiento programado
+96,206,44,high,resolved,2026-09-06 15:11:00,operator-8,2026-09-06 15:13:00,operator-1,2026-09-06 17:56:00,Chofer confirmo todo OK
+97,208,31,high,resolved,2026-09-06 15:09:30,operator-1,2026-09-06 15:17:30,operator-2,2026-09-06 15:32:30,Chofer confirmo todo OK
+98,209,44,low,resolved,2026-09-06 20:35:37,operator-3,2026-09-06 20:48:37,operator-3,2026-09-06 21:25:37,Enviada patrulla
+99,211,40,critical,resolved,2026-09-06 14:49:29,operator-6,2026-09-06 15:02:29,operator-3,2026-09-06 16:39:29,Mantenimiento programado
+100,213,45,critical,resolved,2026-09-07 21:38:53,operator-6,2026-09-07 21:53:53,operator-7,2026-09-07 22:42:53,Mantenimiento programado
+101,217,39,high,resolved,2026-09-07 06:38:04,operator-3,2026-09-07 07:05:04,operator-3,2026-09-07 07:21:04,Falsa alarma
+102,218,28,medium,resolved,2026-09-07 05:39:32,operator-7,2026-09-07 05:59:32,operator-8,2026-09-07 06:19:32,Falsa alarma
+103,219,4,low,resolved,2026-09-07 05:13:48,operator-2,2026-09-09 02:13:48,operator-5,2026-09-09 05:28:48,Enviada patrulla
+104,221,31,high,resolved,2026-09-07 11:55:45,operator-6,2026-09-07 12:02:45,operator-1,2026-09-07 12:20:45,Enviada patrulla
+105,222,40,medium,pending,2026-09-07 00:44:24,,,,,
+106,224,7,medium,acknowledged,2026-09-07 13:06:16,operator-1,2026-09-07 13:31:16,,,
+107,225,38,high,resolved,2026-09-07 07:51:12,operator-2,2026-09-07 09:10:12,operator-6,2026-09-07 12:12:12,Enviada patrulla
+108,227,38,high,resolved,2026-09-07 19:52:12,operator-5,2026-09-07 20:12:12,operator-2,2026-09-07 20:40:12,Reporte generado
+109,228,23,low,acknowledged,2026-09-07 12:19:24,operator-7,2026-09-07 12:22:24,,,
+110,229,31,medium,resolved,2026-09-07 14:20:03,operator-3,2026-09-07 15:42:03,operator-3,2026-09-07 16:54:03,Chofer volvio a la ruta
+111,231,6,medium,resolved,2026-09-07 17:25:10,operator-3,2026-09-07 17:42:10,operator-7,2026-09-07 21:39:10,Chofer volvio a la ruta
+112,232,22,high,resolved,2026-09-07 13:09:17,operator-4,2026-09-07 13:19:17,operator-3,2026-09-07 14:38:17,Falsa alarma
+113,233,45,medium,pending,2026-09-07 20:45:29,,,,,
+114,236,32,high,resolved,2026-09-07 10:39:05,operator-8,2026-09-07 10:58:05,operator-6,2026-09-07 12:12:05,Enviada patrulla
+115,237,2,high,resolved,2026-09-07 16:38:24,operator-7,2026-09-07 16:57:24,operator-2,2026-09-07 17:15:24,Chofer confirmo todo OK
+116,247,45,medium,resolved,2026-09-07 08:57:28,operator-6,2026-09-07 09:19:28,operator-3,2026-09-07 10:13:28,Falsa alarma
+117,251,27,critical,resolved,2026-09-07 16:35:39,operator-1,2026-09-07 16:46:39,operator-4,2026-09-07 18:37:39,Reporte generado
+118,252,11,critical,resolved,2026-09-07 00:04:13,operator-5,2026-09-07 00:23:13,operator-1,2026-09-07 02:17:13,Mantenimiento programado
+119,256,20,critical,resolved,2026-09-07 18:47:15,operator-5,2026-09-07 19:09:15,operator-8,2026-09-07 19:52:15,Enviada patrulla
+120,257,37,medium,resolved,2026-09-07 19:58:52,operator-5,2026-09-07 20:28:52,operator-7,2026-09-07 23:29:52,Chofer volvio a la ruta
+121,261,23,low,resolved,2026-09-07 07:19:25,operator-7,2026-09-07 07:25:25,operator-6,2026-09-07 10:24:25,Mantenimiento programado
+122,262,49,medium,acknowledged,2026-09-07 18:42:47,operator-8,2026-09-07 18:59:47,,,
+123,264,7,high,resolved,2026-09-07 06:07:19,operator-1,2026-09-07 07:19:19,operator-6,2026-09-07 08:21:19,Chofer confirmo todo OK
+124,269,10,medium,resolved,2026-09-07 14:33:34,operator-7,2026-09-07 14:45:34,operator-5,2026-09-07 14:57:34,Enviada patrulla
+125,270,23,critical,acknowledged,2026-09-07 17:14:28,operator-1,2026-09-07 17:34:28,,,
+126,274,1,medium,resolved,2026-09-07 06:16:14,operator-2,2026-09-07 06:20:14,operator-8,2026-09-07 06:49:14,Enviada patrulla
+127,275,37,medium,resolved,2026-09-07 19:38:47,operator-8,2026-09-07 20:01:47,operator-2,2026-09-07 20:56:47,Chofer confirmo todo OK
+128,277,6,critical,resolved,2026-09-07 16:27:00,operator-6,2026-09-07 17:15:00,operator-5,2026-09-07 18:28:00,Chofer volvio a la ruta
+129,282,12,low,resolved,2026-09-07 09:55:07,operator-3,2026-09-07 10:02:07,operator-5,2026-09-07 13:03:07,Mantenimiento programado
+130,287,45,medium,resolved,2026-09-08 16:37:47,operator-4,2026-09-08 16:45:47,operator-5,2026-09-08 19:44:47,Chofer volvio a la ruta
+131,288,35,medium,resolved,2026-09-08 07:48:25,operator-2,2026-09-08 08:17:25,operator-3,2026-09-08 09:57:25,Chofer confirmo todo OK
+132,289,35,medium,resolved,2026-09-08 18:34:02,operator-1,2026-09-08 18:53:02,operator-6,2026-09-08 21:06:02,Chofer confirmo todo OK
+133,291,48,low,resolved,2026-09-08 11:14:57,operator-1,2026-09-08 11:27:57,operator-4,2026-09-08 14:14:57,Reporte generado
+134,292,22,high,resolved,2026-09-08 06:07:25,operator-3,2026-09-08 07:56:25,operator-1,2026-09-08 10:29:25,Falsa alarma
+135,295,4,low,resolved,2026-09-08 18:32:31,operator-5,2026-09-08 18:49:31,operator-3,2026-09-08 20:54:31,Chofer confirmo todo OK
+136,297,36,medium,resolved,2026-09-08 09:39:28,operator-5,2026-09-08 10:04:28,operator-6,2026-09-08 13:57:28,Mantenimiento programado
+137,298,30,low,resolved,2026-09-08 19:55:35,operator-4,2026-09-08 20:04:35,operator-4,2026-09-08 21:55:35,Falsa alarma
+138,300,4,medium,resolved,2026-09-08 09:18:15,operator-6,2026-09-08 09:58:15,operator-2,2026-09-08 12:44:15,Reporte generado
+139,303,39,low,resolved,2026-09-08 10:36:55,operator-1,2026-09-08 11:02:55,operator-1,2026-09-08 13:45:55,Mantenimiento programado
+140,304,16,high,resolved,2026-09-08 09:29:56,operator-3,2026-09-08 09:45:56,operator-5,2026-09-08 11:03:56,Mantenimiento programado
+141,306,32,medium,resolved,2026-09-08 11:16:23,operator-4,2026-09-08 11:33:23,operator-3,2026-09-08 15:07:23,Reporte generado
+142,309,20,medium,resolved,2026-09-08 12:49:00,operator-4,2026-09-08 13:02:00,operator-6,2026-09-08 13:49:00,Chofer volvio a la ruta
+143,313,4,medium,resolved,2026-09-08 11:05:51,operator-6,2026-09-08 12:07:51,operator-2,2026-09-08 12:41:51,Reporte generado
+144,315,6,critical,resolved,2026-09-09 15:52:18,operator-5,2026-09-09 15:59:18,operator-6,2026-09-09 19:42:18,Chofer volvio a la ruta
+145,316,46,medium,resolved,2026-09-09 14:02:17,operator-6,2026-09-09 14:27:17,operator-8,2026-09-09 18:08:17,Mantenimiento programado
+146,321,14,critical,resolved,2026-09-09 22:23:26,operator-2,2026-09-09 22:41:26,operator-3,2026-09-09 23:45:26,Reporte generado
+147,322,29,medium,resolved,2026-09-09 17:54:07,operator-2,2026-09-09 18:14:07,operator-5,2026-09-09 20:41:07,Chofer confirmo todo OK
+148,324,35,medium,acknowledged,2026-09-09 10:18:55,operator-6,2026-09-09 11:43:55,,,
+149,330,50,high,resolved,2026-09-09 08:17:09,operator-2,2026-09-09 08:43:09,operator-7,2026-09-09 11:25:09,Chofer confirmo todo OK
+150,332,1,high,resolved,2026-09-09 13:45:42,operator-6,2026-09-09 13:56:42,operator-2,2026-09-09 17:01:42,Mantenimiento programado
+151,333,32,medium,resolved,2026-09-09 09:49:53,operator-5,2026-09-09 10:12:53,operator-5,2026-09-09 11:01:53,Enviada patrulla
+152,334,25,medium,resolved,2026-09-09 11:51:31,operator-8,2026-09-09 12:08:31,operator-5,2026-09-09 14:18:31,Reporte generado
+153,336,39,low,resolved,2026-09-09 08:32:01,operator-3,2026-09-09 08:43:01,operator-2,2026-09-09 11:38:01,Reporte generado
+154,339,39,medium,resolved,2026-09-09 09:31:03,operator-1,2026-09-09 11:28:03,operator-5,2026-09-09 12:37:03,Chofer confirmo todo OK
+155,340,30,high,resolved,2026-09-09 15:25:08,operator-6,2026-09-09 15:32:08,operator-4,2026-09-09 18:00:08,Reporte generado
+156,342,13,medium,resolved,2026-09-09 20:43:11,operator-5,2026-09-09 20:45:11,operator-4,2026-09-09 22:15:11,Reporte generado
+157,344,1,low,resolved,2026-09-09 18:54:50,operator-5,2026-09-09 19:02:50,operator-2,2026-09-09 20:09:50,Reporte generado
+158,345,44,critical,resolved,2026-09-09 11:03:19,operator-7,2026-09-09 17:03:19,operator-4,2026-09-09 18:11:19,Mantenimiento programado
+159,346,11,low,resolved,2026-09-09 10:32:59,operator-4,2026-09-09 11:29:59,operator-3,2026-09-09 14:22:59,Mantenimiento programado
+160,347,28,low,acknowledged,2026-09-09 14:38:08,operator-3,2026-09-09 14:44:08,,,
+161,348,41,medium,resolved,2026-09-09 13:50:29,operator-5,2026-09-09 14:20:29,operator-1,2026-09-09 15:57:29,Falsa alarma
+162,349,14,critical,resolved,2026-09-09 05:13:16,operator-7,2026-09-09 05:32:16,operator-2,2026-09-09 08:08:16,Enviada patrulla
+163,351,35,medium,resolved,2026-09-10 16:34:24,operator-4,2026-09-10 16:45:24,operator-5,2026-09-10 17:22:24,Mantenimiento programado
+164,352,25,high,resolved,2026-09-10 08:42:32,operator-7,2026-09-10 09:00:32,operator-4,2026-09-10 09:38:32,Chofer confirmo todo OK
+165,354,39,medium,resolved,2026-09-10 14:14:40,operator-1,2026-09-10 14:42:40,operator-5,2026-09-10 16:13:40,Falsa alarma
+166,355,32,critical,resolved,2026-09-10 11:11:59,operator-4,2026-09-10 11:35:59,operator-8,2026-09-10 13:22:59,Chofer volvio a la ruta
+167,356,46,medium,resolved,2026-09-10 07:47:56,operator-6,2026-09-10 08:13:56,operator-2,2026-09-10 09:24:56,Falsa alarma
+168,357,34,critical,acknowledged,2026-09-10 06:50:20,operator-8,2026-09-10 07:04:20,,,
+169,358,7,low,resolved,2026-09-10 15:18:52,operator-5,2026-09-10 15:21:52,operator-7,2026-09-10 15:53:52,Falsa alarma
+170,360,18,medium,resolved,2026-09-10 17:31:34,operator-8,2026-09-10 19:11:34,operator-7,2026-09-10 20:41:34,Reporte generado
+171,361,15,high,resolved,2026-09-10 18:30:26,operator-3,2026-09-10 18:35:26,operator-6,2026-09-10 21:28:26,Mantenimiento programado
+172,362,9,medium,resolved,2026-09-10 19:28:33,operator-1,2026-09-10 19:55:33,operator-7,2026-09-10 21:11:33,Chofer volvio a la ruta
+173,364,25,medium,resolved,2026-09-10 13:31:32,operator-1,2026-09-10 13:41:32,operator-8,2026-09-10 14:49:32,Falsa alarma
+174,367,30,high,resolved,2026-09-10 15:30:39,operator-5,2026-09-10 15:33:39,operator-5,2026-09-10 16:05:39,Falsa alarma
+175,368,28,medium,resolved,2026-09-10 22:16:06,operator-1,2026-09-10 22:31:06,operator-6,2026-09-10 23:36:06,Reporte generado
+176,372,28,critical,resolved,2026-09-10 10:23:31,operator-8,2026-09-10 10:38:31,operator-4,2026-09-10 12:59:31,Mantenimiento programado
+177,373,36,high,resolved,2026-09-10 14:05:45,operator-2,2026-09-10 14:18:45,operator-8,2026-09-10 18:11:45,Chofer confirmo todo OK
+178,375,4,high,resolved,2026-09-10 18:54:24,operator-3,2026-09-10 19:00:24,operator-5,2026-09-10 20:35:24,Falsa alarma
+179,377,4,high,resolved,2026-09-10 17:37:55,operator-2,2026-09-10 17:42:55,operator-2,2026-09-10 19:50:55,Chofer confirmo todo OK
+180,379,18,high,resolved,2026-09-10 15:31:46,operator-5,2026-09-10 15:39:46,operator-1,2026-09-10 17:23:46,Chofer confirmo todo OK
+181,381,44,critical,resolved,2026-09-10 08:06:26,operator-5,2026-09-10 08:27:26,operator-7,2026-09-10 10:54:26,Falsa alarma
+182,383,43,low,resolved,2026-09-10 05:07:52,operator-5,2026-09-10 05:19:52,operator-8,2026-09-10 06:00:52,Enviada patrulla
+183,384,6,low,pending,2026-09-10 09:40:09,,,,,
+184,385,3,medium,resolved,2026-09-10 08:29:26,operator-5,2026-09-10 09:44:26,operator-1,2026-09-10 11:13:26,Enviada patrulla
+185,387,28,critical,resolved,2026-09-11 09:12:18,operator-8,2026-09-11 09:25:18,operator-1,2026-09-11 10:41:18,Mantenimiento programado
+186,388,17,high,resolved,2026-09-11 10:10:32,operator-8,2026-09-11 10:27:32,operator-1,2026-09-11 13:59:32,Falsa alarma
+187,393,18,critical,resolved,2026-09-11 14:08:38,operator-8,2026-09-11 14:31:38,operator-8,2026-09-11 17:07:38,Mantenimiento programado
+188,394,18,low,resolved,2026-09-11 09:14:49,operator-6,2026-09-11 09:36:49,operator-2,2026-09-11 13:02:49,Enviada patrulla
+189,396,32,low,acknowledged,2026-09-11 23:57:30,operator-7,2026-09-12 18:57:30,,,
+190,397,9,low,resolved,2026-09-11 15:58:39,operator-8,2026-09-11 16:02:39,operator-3,2026-09-11 16:24:39,Enviada patrulla
+191,398,10,medium,resolved,2026-09-11 16:06:36,operator-4,2026-09-11 16:47:36,operator-1,2026-09-11 19:35:36,Chofer volvio a la ruta
+192,399,29,critical,resolved,2026-09-11 13:28:35,operator-5,2026-09-11 13:32:35,operator-5,2026-09-11 15:34:35,Reporte generado
+193,402,4,high,resolved,2026-09-11 00:41:23,operator-3,2026-09-11 22:41:23,operator-8,2026-09-11 23:52:23,Enviada patrulla
+194,403,37,medium,resolved,2026-09-11 10:54:53,operator-6,2026-09-12 19:54:53,operator-5,2026-09-12 22:06:53,Mantenimiento programado
+195,404,17,high,resolved,2026-09-11 18:22:07,operator-4,2026-09-11 19:21:07,operator-4,2026-09-11 20:24:07,Reporte generado
+196,409,40,low,resolved,2026-09-11 08:44:46,operator-1,2026-09-11 08:52:46,operator-3,2026-09-11 11:25:46,Mantenimiento programado
+197,410,8,medium,resolved,2026-09-11 06:04:11,operator-5,2026-09-11 06:18:11,operator-5,2026-09-11 09:17:11,Enviada patrulla
+198,411,41,high,resolved,2026-09-11 14:05:20,operator-5,2026-09-11 14:34:20,operator-8,2026-09-11 15:14:20,Reporte generado
+199,413,4,critical,resolved,2026-09-11 11:39:23,operator-4,2026-09-11 12:01:23,operator-1,2026-09-11 15:23:23,Reporte generado
+200,416,28,medium,acknowledged,2026-09-11 00:49:31,operator-3,2026-09-11 01:18:31,,,
+201,417,4,low,resolved,2026-09-11 12:50:47,operator-4,2026-09-11 14:45:47,operator-3,2026-09-11 17:20:47,Falsa alarma
+202,418,42,medium,resolved,2026-09-11 19:31:31,operator-2,2026-09-11 19:49:31,operator-2,2026-09-11 22:51:31,Reporte generado
+203,420,37,low,resolved,2026-09-12 09:17:17,operator-4,2026-09-12 10:56:17,operator-7,2026-09-12 14:53:17,Enviada patrulla
+204,424,11,low,resolved,2026-09-12 11:51:34,operator-6,2026-09-12 12:51:34,operator-5,2026-09-12 14:49:34,Mantenimiento programado
+205,425,32,high,resolved,2026-09-12 08:13:04,operator-5,2026-09-12 08:26:04,operator-8,2026-09-12 11:55:04,Reporte generado
+206,426,29,low,resolved,2026-09-12 08:50:42,operator-7,2026-09-14 06:50:42,operator-5,2026-09-14 07:41:42,Chofer volvio a la ruta
+207,428,40,low,pending,2026-09-12 17:24:23,,,,,
+208,429,4,medium,resolved,2026-09-12 02:02:10,operator-2,2026-09-12 02:23:10,operator-6,2026-09-12 03:39:10,Chofer volvio a la ruta
+209,431,43,critical,resolved,2026-09-12 00:07:40,operator-8,2026-09-12 00:20:40,operator-7,2026-09-12 01:05:40,Enviada patrulla
+210,433,45,high,resolved,2026-09-12 08:31:53,operator-4,2026-09-12 10:02:53,operator-4,2026-09-12 11:08:53,Enviada patrulla
+211,434,39,high,pending,2026-09-12 13:40:36,,,,,
+212,435,19,low,pending,2026-09-12 08:58:32,,,,,
+213,436,40,high,acknowledged,2026-09-12 06:47:56,operator-7,2026-09-12 07:07:56,,,
+214,437,11,low,resolved,2026-09-12 08:31:08,operator-6,2026-09-12 08:50:08,operator-6,2026-09-12 12:05:08,Reporte generado
+215,438,43,medium,resolved,2026-09-12 11:12:46,operator-6,2026-09-12 13:03:46,operator-5,2026-09-12 16:06:46,Mantenimiento programado
+216,441,25,low,resolved,2026-09-12 14:35:17,operator-2,2026-09-12 14:48:17,operator-8,2026-09-12 18:22:17,Chofer volvio a la ruta
+217,444,22,low,resolved,2026-09-12 14:57:34,operator-3,2026-09-12 15:00:34,operator-5,2026-09-12 16:38:34,Reporte generado
+218,448,47,low,resolved,2026-09-12 16:05:46,operator-1,2026-09-13 05:05:46,operator-5,2026-09-13 08:11:46,Chofer volvio a la ruta
+219,450,26,high,resolved,2026-09-13 09:23:26,operator-3,2026-09-13 09:26:26,operator-8,2026-09-13 12:48:26,Falsa alarma
+220,451,50,high,resolved,2026-09-13 08:08:37,operator-3,2026-09-13 08:13:37,operator-4,2026-09-13 10:13:37,Chofer confirmo todo OK
+221,452,31,low,resolved,2026-09-13 05:00:27,operator-4,2026-09-13 05:26:27,operator-1,2026-09-13 06:29:27,Falsa alarma
+222,453,21,critical,resolved,2026-09-13 16:46:09,operator-3,2026-09-13 17:14:09,operator-3,2026-09-13 17:54:09,Chofer confirmo todo OK
+223,454,20,low,resolved,2026-09-13 08:19:44,operator-6,2026-09-13 08:30:44,operator-6,2026-09-13 11:07:44,Enviada patrulla
+224,455,41,low,pending,2026-09-13 17:53:24,,,,,
+225,458,27,medium,resolved,2026-09-13 05:36:51,operator-1,2026-09-13 06:05:51,operator-5,2026-09-13 08:44:51,Mantenimiento programado
+226,459,8,low,resolved,2026-09-13 17:03:27,operator-7,2026-09-13 18:29:27,operator-4,2026-09-13 22:15:27,Chofer confirmo todo OK
+227,463,29,medium,pending,2026-09-13 14:43:03,,,,,
+228,465,33,critical,pending,2026-09-13 12:33:19,,,,,
+229,473,11,high,acknowledged,2026-09-13 09:53:25,operator-7,2026-09-13 10:29:25,,,
+230,479,39,critical,resolved,2026-09-14 10:51:34,operator-3,2026-09-14 11:12:34,operator-6,2026-09-14 15:05:34,Chofer confirmo todo OK
+231,481,46,medium,resolved,2026-09-14 14:27:50,operator-8,2026-09-14 14:48:50,operator-6,2026-09-14 17:36:50,Chofer volvio a la ruta
+232,482,39,critical,acknowledged,2026-09-14 12:27:43,operator-7,2026-09-14 12:41:43,,,
+233,486,22,low,resolved,2026-09-14 07:43:00,operator-2,2026-09-14 07:54:00,operator-3,2026-09-14 09:50:00,Chofer confirmo todo OK
+234,490,23,medium,resolved,2026-09-14 11:49:09,operator-4,2026-09-14 11:56:09,operator-1,2026-09-14 14:29:09,Falsa alarma
+235,493,12,critical,pending,2026-09-14 13:05:00,,,,,
+236,495,4,high,resolved,2026-09-14 14:27:32,operator-2,2026-09-14 14:52:32,operator-5,2026-09-14 18:49:32,Enviada patrulla
+237,496,16,low,resolved,2026-09-14 10:12:44,operator-3,2026-09-14 10:17:44,operator-6,2026-09-14 13:19:44,Mantenimiento programado
+238,501,40,medium,acknowledged,2026-09-14 11:57:10,operator-6,2026-09-15 03:57:10,,,
+239,502,44,critical,resolved,2026-09-14 06:13:36,operator-2,2026-09-14 06:34:36,operator-6,2026-09-14 08:34:36,Falsa alarma
+240,504,13,critical,resolved,2026-09-14 15:54:44,operator-6,2026-09-14 16:11:44,operator-3,2026-09-14 16:41:44,Chofer volvio a la ruta
+241,506,3,low,resolved,2026-09-14 12:33:24,operator-8,2026-09-14 12:53:24,operator-2,2026-09-14 14:06:24,Chofer volvio a la ruta
+242,507,24,medium,resolved,2026-09-14 15:36:12,operator-2,2026-09-14 15:38:12,operator-1,2026-09-14 19:30:12,Mantenimiento programado
+243,508,48,critical,resolved,2026-09-14 11:48:10,operator-7,2026-09-14 12:09:10,operator-2,2026-09-14 15:01:10,Enviada patrulla
+244,512,9,low,resolved,2026-09-14 08:19:49,operator-4,2026-09-14 08:37:49,operator-5,2026-09-14 09:54:49,Mantenimiento programado
+245,514,33,medium,resolved,2026-09-14 11:15:28,operator-5,2026-09-14 11:17:28,operator-2,2026-09-14 14:55:28,Enviada patrulla
+246,515,1,critical,resolved,2026-09-14 16:54:21,operator-8,2026-09-14 17:22:21,operator-8,2026-09-14 19:52:21,Falsa alarma
+247,516,38,low,resolved,2026-09-14 08:09:41,operator-2,2026-09-14 08:21:41,operator-1,2026-09-14 11:06:41,Enviada patrulla
+248,517,50,low,acknowledged,2026-09-14 17:28:44,operator-8,2026-09-14 17:30:44,,,
+249,519,19,high,resolved,2026-09-14 14:59:24,operator-7,2026-09-14 15:28:24,operator-7,2026-09-14 16:01:24,Enviada patrulla
+250,520,10,medium,acknowledged,2026-09-14 18:13:50,operator-5,2026-09-14 19:04:50,,,
+251,522,44,high,acknowledged,2026-09-14 11:35:43,operator-6,2026-09-14 12:01:43,,,
+252,524,22,critical,resolved,2026-09-14 17:12:33,operator-7,2026-09-14 17:36:33,operator-3,2026-09-14 20:15:33,Falsa alarma
+253,525,5,medium,acknowledged,2026-09-14 13:46:24,operator-5,2026-09-14 14:09:24,,,
+254,527,49,medium,acknowledged,2026-09-14 14:40:00,operator-7,2026-09-14 14:57:00,,,
+255,528,39,low,resolved,2026-09-14 14:26:58,operator-2,2026-09-14 14:54:58,operator-3,2026-09-14 17:52:58,Chofer volvio a la ruta
+256,531,49,medium,resolved,2026-09-14 06:57:00,operator-8,2026-09-14 07:23:00,operator-5,2026-09-14 08:25:00,Enviada patrulla
+257,532,19,low,resolved,2026-09-14 19:13:45,operator-7,2026-09-14 21:07:45,operator-4,2026-09-14 22:08:45,Chofer confirmo todo OK
+258,533,2,low,resolved,2026-09-14 03:41:21,operator-8,2026-09-14 04:06:21,operator-8,2026-09-14 08:03:21,Chofer volvio a la ruta
+259,534,43,high,resolved,2026-09-14 16:17:13,operator-2,2026-09-14 16:46:13,operator-4,2026-09-14 17:26:13,Falsa alarma
+260,536,32,medium,resolved,2026-09-14 20:49:04,operator-3,2026-09-14 20:58:04,operator-2,2026-09-14 22:18:04,Reporte generado
+261,538,37,high,acknowledged,2026-09-14 16:32:45,operator-8,2026-09-14 16:38:45,,,
+262,541,11,high,resolved,2026-09-15 15:19:24,operator-1,2026-09-15 15:47:24,operator-2,2026-09-15 19:32:24,Falsa alarma
+263,543,29,high,acknowledged,2026-09-15 15:55:08,operator-1,2026-09-15 16:48:08,,,
+264,546,9,medium,acknowledged,2026-09-15 12:36:06,operator-2,2026-09-15 12:53:06,,,
+265,548,30,low,resolved,2026-09-15 08:20:04,operator-5,2026-09-15 08:54:04,operator-6,2026-09-15 09:40:04,Enviada patrulla
+266,549,26,medium,resolved,2026-09-15 02:13:42,operator-5,2026-09-15 03:06:42,operator-3,2026-09-15 03:58:42,Mantenimiento programado
+267,551,39,critical,resolved,2026-09-15 18:48:17,operator-4,2026-09-15 19:16:17,operator-2,2026-09-15 23:04:17,Falsa alarma
+268,553,32,critical,resolved,2026-09-15 10:44:45,operator-1,2026-09-15 11:14:45,operator-6,2026-09-15 14:58:45,Reporte generado
+269,555,14,critical,resolved,2026-09-15 20:45:11,operator-4,2026-09-15 21:02:11,operator-4,2026-09-15 22:09:11,Mantenimiento programado
+270,557,32,critical,acknowledged,2026-09-15 14:51:46,operator-6,2026-09-15 15:13:46,,,
+271,558,15,critical,resolved,2026-09-15 10:12:03,operator-7,2026-09-15 10:23:03,operator-2,2026-09-15 11:17:03,Chofer volvio a la ruta
+272,560,22,low,resolved,2026-09-15 10:15:36,operator-2,2026-09-15 10:21:36,operator-3,2026-09-15 14:01:36,Mantenimiento programado
+273,561,15,high,resolved,2026-09-15 22:23:30,operator-6,2026-09-15 22:45:30,operator-4,2026-09-16 01:45:30,Chofer confirmo todo OK
+274,562,15,medium,resolved,2026-09-15 09:32:01,operator-6,2026-09-15 10:02:01,operator-2,2026-09-15 10:23:01,Chofer volvio a la ruta
+275,563,36,high,pending,2026-09-15 07:24:31,,,,,
+276,568,11,medium,resolved,2026-09-15 22:06:38,operator-5,2026-09-15 22:46:38,operator-5,2026-09-16 01:06:38,Mantenimiento programado
+277,575,10,medium,resolved,2026-09-16 21:35:31,operator-8,2026-09-16 21:46:31,operator-5,2026-09-16 23:00:31,Falsa alarma
+278,577,49,high,resolved,2026-09-16 09:09:46,operator-1,2026-09-16 09:29:46,operator-7,2026-09-16 10:46:46,Mantenimiento programado
+279,578,44,low,resolved,2026-09-16 10:04:55,operator-6,2026-09-16 10:28:55,operator-5,2026-09-16 12:42:55,Enviada patrulla
+280,579,24,high,resolved,2026-09-16 01:35:03,operator-7,2026-09-16 01:41:03,operator-7,2026-09-16 03:07:03,Mantenimiento programado
+281,584,34,medium,resolved,2026-09-16 09:02:09,operator-2,2026-09-16 09:08:09,operator-2,2026-09-16 10:18:09,Falsa alarma
+282,589,44,medium,resolved,2026-09-16 22:39:02,operator-3,2026-09-16 22:56:02,operator-8,2026-09-17 02:17:02,Reporte generado
+283,590,36,medium,resolved,2026-09-16 11:39:13,operator-2,2026-09-16 11:49:13,operator-6,2026-09-16 12:41:13,Chofer volvio a la ruta
+284,595,36,medium,resolved,2026-09-16 10:03:35,operator-8,2026-09-16 10:32:35,operator-1,2026-09-16 11:19:35,Chofer confirmo todo OK
+285,596,23,low,resolved,2026-09-16 06:55:56,operator-8,2026-09-16 07:23:56,operator-1,2026-09-16 07:45:56,Chofer confirmo todo OK
+286,597,16,medium,resolved,2026-09-16 11:00:56,operator-8,2026-09-16 12:41:56,operator-4,2026-09-16 14:47:56,Falsa alarma
+287,599,49,medium,resolved,2026-09-16 12:54:09,operator-8,2026-09-16 13:48:09,operator-6,2026-09-16 15:31:09,Reporte generado
+288,602,50,high,pending,2026-09-16 16:49:56,,,,,
+289,603,13,low,resolved,2026-09-16 12:56:00,operator-6,2026-09-16 13:22:00,operator-2,2026-09-16 17:17:00,Reporte generado
+290,604,43,high,acknowledged,2026-09-16 05:35:57,operator-2,2026-09-16 05:59:57,,,
+291,605,2,low,acknowledged,2026-09-16 11:25:37,operator-3,2026-09-16 11:35:37,,,
+292,608,23,critical,resolved,2026-09-17 11:07:56,operator-7,2026-09-17 11:09:56,operator-4,2026-09-17 12:24:56,Falsa alarma
+293,613,41,critical,resolved,2026-09-17 14:02:20,operator-8,2026-09-17 14:25:20,operator-2,2026-09-17 17:37:20,Enviada patrulla
+294,620,3,high,resolved,2026-09-17 06:16:12,operator-1,2026-09-17 06:44:12,operator-1,2026-09-17 10:35:12,Enviada patrulla
+295,623,25,critical,resolved,2026-09-17 08:29:34,operator-3,2026-09-17 08:38:34,operator-4,2026-09-17 10:03:34,Chofer volvio a la ruta
+296,627,47,critical,resolved,2026-09-17 18:33:56,operator-1,2026-09-17 18:42:56,operator-2,2026-09-17 20:56:56,Falsa alarma
+297,628,13,medium,resolved,2026-09-17 12:23:30,operator-7,2026-09-17 12:42:30,operator-2,2026-09-17 15:25:30,Chofer volvio a la ruta
+298,629,26,low,resolved,2026-09-17 12:03:56,operator-3,2026-09-17 12:31:56,operator-3,2026-09-17 14:41:56,Mantenimiento programado
+299,630,17,medium,resolved,2026-09-17 14:48:42,operator-2,2026-09-17 15:02:42,operator-3,2026-09-17 16:43:42,Enviada patrulla
+300,632,28,medium,resolved,2026-09-17 09:24:02,operator-7,2026-09-17 09:29:02,operator-6,2026-09-17 11:22:02,Chofer volvio a la ruta
+301,635,34,high,resolved,2026-09-18 08:49:57,operator-8,2026-09-18 19:49:57,operator-7,2026-09-18 21:51:57,Chofer volvio a la ruta
+302,636,34,critical,resolved,2026-09-18 09:26:16,operator-8,2026-09-18 09:38:16,operator-2,2026-09-18 11:22:16,Chofer volvio a la ruta
+303,638,15,low,acknowledged,2026-09-18 18:10:40,operator-8,2026-09-18 18:23:40,,,
+304,640,24,medium,pending,2026-09-18 04:11:05,,,,,
+305,641,32,medium,acknowledged,2026-09-18 08:19:04,operator-2,2026-09-18 08:41:04,,,
+306,645,34,low,acknowledged,2026-09-18 14:38:41,operator-3,2026-09-18 14:41:41,,,
+307,646,22,medium,resolved,2026-09-18 05:35:57,operator-8,2026-09-18 05:43:57,operator-6,2026-09-18 06:27:57,Chofer volvio a la ruta
+308,647,29,medium,resolved,2026-09-18 11:22:15,operator-2,2026-09-18 11:48:15,operator-3,2026-09-18 12:11:15,Chofer confirmo todo OK
+309,648,50,medium,resolved,2026-09-18 08:49:11,operator-8,2026-09-18 09:16:11,operator-5,2026-09-18 12:18:11,Enviada patrulla
+310,650,22,low,resolved,2026-09-18 16:48:10,operator-3,2026-09-20 06:48:10,operator-5,2026-09-20 08:21:10,Chofer confirmo todo OK
+311,651,4,medium,resolved,2026-09-18 14:17:24,operator-7,2026-09-18 14:21:24,operator-2,2026-09-18 17:05:24,Mantenimiento programado
+312,652,6,low,resolved,2026-09-18 06:09:35,operator-5,2026-09-18 06:22:35,operator-4,2026-09-18 07:12:35,Chofer confirmo todo OK
+313,653,17,medium,resolved,2026-09-18 23:56:55,operator-3,2026-09-19 00:10:55,operator-7,2026-09-19 01:02:55,Reporte generado
+314,655,33,medium,resolved,2026-09-18 08:28:34,operator-6,2026-09-18 08:38:34,operator-6,2026-09-18 12:00:34,Falsa alarma
+315,657,9,medium,resolved,2026-09-18 15:48:12,operator-7,2026-09-18 16:15:12,operator-3,2026-09-18 17:31:12,Mantenimiento programado
+316,658,42,low,resolved,2026-09-18 15:26:35,operator-8,2026-09-18 15:35:35,operator-7,2026-09-18 16:06:35,Chofer volvio a la ruta
+317,660,17,low,pending,2026-09-18 19:15:43,,,,,
+318,661,31,medium,resolved,2026-09-18 18:17:22,operator-6,2026-09-18 18:31:22,operator-6,2026-09-18 19:41:22,Falsa alarma
+319,663,18,medium,resolved,2026-09-18 11:34:43,operator-2,2026-09-18 11:36:43,operator-1,2026-09-18 13:14:43,Reporte generado
+320,666,18,critical,resolved,2026-09-18 10:54:24,operator-1,2026-09-18 11:13:24,operator-4,2026-09-18 13:38:24,Mantenimiento programado
+321,674,48,high,resolved,2026-09-19 16:43:05,operator-8,2026-09-19 17:03:05,operator-3,2026-09-19 18:19:05,Mantenimiento programado
+322,675,40,critical,resolved,2026-09-19 14:50:23,operator-5,2026-09-19 14:53:23,operator-7,2026-09-19 15:57:23,Enviada patrulla
+323,676,3,low,resolved,2026-09-19 10:28:23,operator-8,2026-09-19 10:48:23,operator-6,2026-09-19 14:44:23,Chofer volvio a la ruta
+324,683,19,high,acknowledged,2026-09-19 11:37:05,operator-2,2026-09-19 12:03:05,,,
+325,684,6,medium,resolved,2026-09-19 16:57:56,operator-5,2026-09-19 17:13:56,operator-2,2026-09-19 18:58:56,Chofer volvio a la ruta
+326,688,38,high,acknowledged,2026-09-19 15:54:59,operator-3,2026-09-19 15:58:59,,,
+327,690,41,high,acknowledged,2026-09-19 22:19:33,operator-3,2026-09-19 22:21:33,,,
+328,691,22,high,acknowledged,2026-09-19 07:36:56,operator-6,2026-09-19 07:44:56,,,
+329,692,40,low,resolved,2026-09-19 07:47:57,operator-3,2026-09-19 07:55:57,operator-4,2026-09-19 08:15:57,Chofer confirmo todo OK
+330,693,14,medium,resolved,2026-09-19 15:18:13,operator-5,2026-09-19 15:33:13,operator-2,2026-09-19 19:05:13,Enviada patrulla
+331,695,29,medium,resolved,2026-09-19 03:02:30,operator-8,2026-09-19 03:17:30,operator-1,2026-09-19 04:50:30,Chofer confirmo todo OK
+332,698,29,low,resolved,2026-09-19 10:50:03,operator-2,2026-09-20 17:50:03,operator-4,2026-09-20 21:33:03,Chofer volvio a la ruta
+333,702,8,critical,resolved,2026-09-19 10:42:01,operator-1,2026-09-19 10:58:01,operator-8,2026-09-19 13:29:01,Chofer confirmo todo OK
+334,704,9,low,pending,2026-09-19 13:07:15,,,,,
+335,705,25,medium,acknowledged,2026-09-19 16:33:27,operator-6,2026-09-19 16:49:27,,,
+336,707,28,critical,pending,2026-09-19 20:07:34,,,,,
+337,708,3,high,pending,2026-09-19 05:18:50,,,,,
+338,712,6,medium,resolved,2026-09-20 07:16:24,operator-2,2026-09-20 07:19:24,operator-4,2026-09-20 09:40:24,Falsa alarma
+339,713,29,high,resolved,2026-09-20 13:56:01,operator-1,2026-09-20 15:35:01,operator-2,2026-09-20 17:21:01,Chofer volvio a la ruta
+340,716,23,high,resolved,2026-09-20 13:43:39,operator-1,2026-09-20 14:11:39,operator-1,2026-09-20 14:46:39,Falsa alarma
+341,718,45,low,resolved,2026-09-20 16:52:15,operator-4,2026-09-20 17:20:15,operator-1,2026-09-20 21:13:15,Mantenimiento programado
+342,719,49,low,resolved,2026-09-20 05:25:11,operator-2,2026-09-20 11:25:11,operator-7,2026-09-20 14:42:11,Enviada patrulla
+343,720,27,low,resolved,2026-09-20 17:26:04,operator-7,2026-09-20 17:53:04,operator-7,2026-09-20 20:01:04,Enviada patrulla
+344,723,40,medium,resolved,2026-09-20 03:16:25,operator-7,2026-09-20 03:20:25,operator-3,2026-09-20 04:28:25,Enviada patrulla
+345,724,18,medium,resolved,2026-09-20 03:20:14,operator-3,2026-09-20 03:30:14,operator-6,2026-09-20 06:11:14,Enviada patrulla
+346,726,7,high,resolved,2026-09-20 07:57:34,operator-8,2026-09-20 08:26:34,operator-3,2026-09-20 08:41:34,Mantenimiento programado
+347,728,11,critical,resolved,2026-09-20 02:43:37,operator-5,2026-09-20 02:50:37,operator-3,2026-09-20 06:09:37,Reporte generado
+348,729,16,high,pending,2026-09-20 10:33:27,,,,,
+349,730,27,critical,resolved,2026-09-20 19:38:10,operator-8,2026-09-20 20:02:10,operator-6,2026-09-20 21:40:10,Chofer volvio a la ruta
+350,732,21,high,pending,2026-09-20 15:44:51,,,,,
+351,734,31,low,resolved,2026-09-20 17:47:54,operator-2,2026-09-20 17:56:54,operator-8,2026-09-20 20:54:54,Reporte generado
+352,735,16,high,resolved,2026-09-20 13:57:09,operator-4,2026-09-20 14:20:09,operator-1,2026-09-20 15:09:09,Falsa alarma
+353,736,36,medium,resolved,2026-09-20 09:25:24,operator-3,2026-09-20 09:47:24,operator-4,2026-09-20 10:00:24,Chofer volvio a la ruta
+354,739,35,critical,resolved,2026-09-20 18:31:56,operator-3,2026-09-20 18:38:56,operator-8,2026-09-20 20:58:56,Enviada patrulla
+355,740,27,low,resolved,2026-09-20 08:40:27,operator-5,2026-09-20 09:08:27,operator-7,2026-09-20 11:54:27,Falsa alarma
+356,741,45,high,resolved,2026-09-20 15:08:52,operator-3,2026-09-20 16:33:52,operator-7,2026-09-20 19:08:52,Chofer volvio a la ruta
+357,748,16,high,pending,2026-09-21 16:54:04,,,,,
+358,750,33,critical,resolved,2026-09-21 15:34:56,operator-6,2026-09-21 16:02:56,operator-5,2026-09-21 19:53:56,Mantenimiento programado
+359,758,16,low,resolved,2026-09-21 08:01:54,operator-8,2026-09-21 08:08:54,operator-4,2026-09-21 10:26:54,Reporte generado
+360,760,11,high,acknowledged,2026-09-21 18:43:23,operator-3,2026-09-21 19:10:23,,,
+361,764,44,critical,resolved,2026-09-21 12:48:28,operator-5,2026-09-21 14:34:28,operator-5,2026-09-21 16:33:28,Mantenimiento programado
+362,767,1,medium,resolved,2026-09-21 13:52:23,operator-5,2026-09-21 13:57:23,operator-7,2026-09-21 15:06:23,Chofer confirmo todo OK
+363,768,38,high,resolved,2026-09-21 14:46:01,operator-3,2026-09-21 16:26:01,operator-3,2026-09-21 17:31:01,Falsa alarma
+364,769,49,high,resolved,2026-09-21 11:42:20,operator-7,2026-09-21 11:56:20,operator-3,2026-09-21 14:17:20,Falsa alarma
+365,777,44,medium,resolved,2026-09-21 11:58:34,operator-1,2026-09-22 03:58:34,operator-4,2026-09-22 04:36:34,Falsa alarma
+366,778,5,critical,resolved,2026-09-21 08:25:31,operator-2,2026-09-21 08:46:31,operator-6,2026-09-21 12:46:31,Reporte generado
+367,781,27,medium,acknowledged,2026-09-21 22:31:44,operator-6,2026-09-21 22:35:44,,,
+368,783,35,high,acknowledged,2026-09-21 18:48:12,operator-4,2026-09-21 19:01:12,,,
+369,785,11,low,resolved,2026-09-21 05:31:18,operator-7,2026-09-21 06:01:18,operator-1,2026-09-21 07:37:18,Enviada patrulla
+370,787,36,critical,acknowledged,2026-09-21 09:35:54,operator-8,2026-09-21 09:48:54,,,
+371,788,32,medium,resolved,2026-09-21 09:53:47,operator-1,2026-09-21 10:31:47,operator-2,2026-09-21 13:28:47,Chofer volvio a la ruta
+372,789,31,critical,resolved,2026-09-21 10:27:29,operator-8,2026-09-21 10:33:29,operator-4,2026-09-21 12:47:29,Falsa alarma
+373,791,8,critical,resolved,2026-09-21 13:32:42,operator-7,2026-09-21 13:48:42,operator-4,2026-09-21 16:38:42,Enviada patrulla
+374,792,35,low,resolved,2026-09-21 11:47:22,operator-7,2026-09-21 11:54:22,operator-8,2026-09-21 15:31:22,Chofer confirmo todo OK
+375,795,26,low,resolved,2026-09-21 13:46:58,operator-6,2026-09-21 14:02:58,operator-8,2026-09-21 15:10:58,Chofer volvio a la ruta
+376,796,50,low,acknowledged,2026-09-21 17:01:52,operator-5,2026-09-22 22:01:52,,,
+377,797,49,low,resolved,2026-09-21 13:40:13,operator-5,2026-09-21 14:07:13,operator-7,2026-09-21 17:24:13,Chofer volvio a la ruta
+378,798,31,high,resolved,2026-09-21 10:10:13,operator-2,2026-09-21 10:40:13,operator-8,2026-09-21 12:35:13,Mantenimiento programado
+379,800,17,low,pending,2026-09-22 08:50:29,,,,,
+380,802,29,high,resolved,2026-09-22 15:39:27,operator-5,2026-09-22 15:58:27,operator-6,2026-09-22 18:13:27,Falsa alarma
+381,804,10,critical,acknowledged,2026-09-22 17:22:32,operator-6,2026-09-22 17:33:32,,,
+382,810,6,high,resolved,2026-09-22 06:25:33,operator-5,2026-09-22 06:27:33,operator-2,2026-09-22 07:15:33,Chofer volvio a la ruta
+383,811,37,low,resolved,2026-09-22 21:54:42,operator-2,2026-09-22 21:59:42,operator-8,2026-09-23 01:23:42,Chofer confirmo todo OK
+384,817,41,high,resolved,2026-09-22 08:11:20,operator-7,2026-09-22 08:25:20,operator-7,2026-09-22 09:07:20,Enviada patrulla
+385,818,29,medium,resolved,2026-09-22 17:40:44,operator-1,2026-09-22 17:49:44,operator-3,2026-09-22 18:07:44,Reporte generado
+386,819,31,low,pending,2026-09-22 14:24:02,,,,,
+387,822,42,high,resolved,2026-09-22 23:06:39,operator-8,2026-09-22 23:34:39,operator-4,2026-09-23 02:35:39,Chofer volvio a la ruta
+388,823,25,critical,resolved,2026-09-22 09:58:31,operator-8,2026-09-22 10:23:31,operator-1,2026-09-22 13:59:31,Chofer volvio a la ruta
+389,824,5,high,resolved,2026-09-23 21:38:45,operator-6,2026-09-23 21:54:45,operator-8,2026-09-23 22:35:45,Falsa alarma
+390,825,44,high,resolved,2026-09-23 06:08:59,operator-5,2026-09-23 06:38:59,operator-3,2026-09-23 10:21:59,Chofer volvio a la ruta
+391,826,12,low,resolved,2026-09-23 12:20:46,operator-8,2026-09-23 12:29:46,operator-8,2026-09-23 16:25:46,Chofer volvio a la ruta
+392,828,37,critical,pending,2026-09-23 20:40:33,,,,,
+393,830,29,medium,pending,2026-09-23 16:58:15,,,,,
+394,833,40,high,resolved,2026-09-23 09:38:40,operator-4,2026-09-23 09:55:40,operator-7,2026-09-23 12:41:40,Mantenimiento programado
+395,834,9,medium,acknowledged,2026-09-23 12:01:38,operator-3,2026-09-23 12:27:38,,,
+396,835,41,medium,pending,2026-09-23 10:26:43,,,,,
+397,836,46,critical,resolved,2026-09-23 09:16:33,operator-8,2026-09-23 09:40:33,operator-6,2026-09-23 11:53:33,Chofer volvio a la ruta
+398,838,22,high,acknowledged,2026-09-23 20:35:58,operator-8,2026-09-23 20:55:58,,,
+399,841,26,medium,resolved,2026-09-23 20:07:26,operator-3,2026-09-23 20:30:26,operator-6,2026-09-23 23:47:26,Reporte generado
+400,842,5,high,resolved,2026-09-23 11:15:23,operator-7,2026-09-23 11:19:23,operator-4,2026-09-23 12:42:23,Falsa alarma
+401,843,43,medium,resolved,2026-09-23 09:16:41,operator-6,2026-09-23 09:38:41,operator-1,2026-09-23 11:07:41,Falsa alarma
+402,844,46,critical,resolved,2026-09-23 02:51:56,operator-1,2026-09-23 03:15:56,operator-4,2026-09-23 06:28:56,Chofer confirmo todo OK
+403,846,30,high,resolved,2026-09-23 08:42:15,operator-3,2026-09-23 09:11:15,operator-2,2026-09-23 09:58:15,Chofer confirmo todo OK
+404,849,17,medium,acknowledged,2026-09-23 17:51:48,operator-8,2026-09-23 18:00:48,,,
+405,850,25,low,resolved,2026-09-23 18:51:15,operator-5,2026-09-23 19:01:15,operator-4,2026-09-23 22:53:15,Chofer volvio a la ruta
+406,851,7,medium,acknowledged,2026-09-23 09:06:51,operator-8,2026-09-23 10:33:51,,,
+407,852,7,low,resolved,2026-09-23 06:43:49,operator-6,2026-09-23 08:06:49,operator-2,2026-09-23 11:58:49,Enviada patrulla
+408,853,15,low,resolved,2026-09-23 14:05:40,operator-6,2026-09-23 14:35:40,operator-4,2026-09-23 15:41:40,Reporte generado
+409,855,17,medium,resolved,2026-09-23 18:00:43,operator-7,2026-09-23 18:18:43,operator-1,2026-09-23 20:11:43,Chofer confirmo todo OK
+410,856,30,critical,acknowledged,2026-09-23 18:31:44,operator-8,2026-09-23 19:03:44,,,
+411,858,38,low,resolved,2026-09-23 11:58:16,operator-6,2026-09-23 12:20:16,operator-6,2026-09-23 12:34:16,Reporte generado
+412,859,34,low,pending,2026-09-23 16:56:48,,,,,
+413,860,39,high,resolved,2026-09-23 14:55:25,operator-3,2026-09-23 15:51:25,operator-5,2026-09-23 17:39:25,Chofer confirmo todo OK
+414,861,39,low,resolved,2026-09-23 09:47:18,operator-5,2026-09-23 09:54:18,operator-5,2026-09-23 10:07:18,Falsa alarma
+415,862,45,high,resolved,2026-09-24 11:20:08,operator-7,2026-09-24 11:40:08,operator-1,2026-09-24 12:02:08,Chofer volvio a la ruta
+416,866,34,medium,resolved,2026-09-24 08:00:21,operator-2,2026-09-24 08:18:21,operator-4,2026-09-24 10:59:21,Reporte generado
+417,868,47,critical,resolved,2026-09-24 16:12:00,operator-4,2026-09-24 16:30:00,operator-2,2026-09-24 19:03:00,Enviada patrulla
+418,871,23,low,resolved,2026-09-24 23:03:28,operator-2,2026-09-24 23:21:28,operator-6,2026-09-25 01:30:28,Chofer confirmo todo OK
+419,873,20,low,pending,2026-09-24 10:21:34,,,,,
+420,878,33,medium,resolved,2026-09-24 14:52:38,operator-3,2026-09-24 15:04:38,operator-4,2026-09-24 18:09:38,Falsa alarma
+421,879,6,critical,acknowledged,2026-09-24 09:58:35,operator-2,2026-09-24 10:23:35,,,
+422,882,20,medium,acknowledged,2026-09-24 13:40:42,operator-5,2026-09-24 13:56:42,,,
+423,884,45,high,resolved,2026-09-24 17:59:34,operator-7,2026-09-26 02:59:34,operator-3,2026-09-26 06:33:34,Mantenimiento programado
+424,886,22,high,resolved,2026-09-24 09:16:02,operator-3,2026-09-24 09:20:02,operator-7,2026-09-24 10:52:02,Chofer confirmo todo OK
+425,889,2,medium,resolved,2026-09-24 10:51:01,operator-6,2026-09-24 11:17:01,operator-4,2026-09-24 12:31:01,Chofer confirmo todo OK
+426,890,32,low,acknowledged,2026-09-24 14:20:28,operator-5,2026-09-25 04:20:28,,,
+427,891,43,high,resolved,2026-09-25 10:52:57,operator-1,2026-09-25 11:06:57,operator-8,2026-09-25 14:18:57,Mantenimiento programado
+428,893,47,critical,resolved,2026-09-25 10:41:35,operator-5,2026-09-25 11:06:35,operator-6,2026-09-25 13:05:35,Mantenimiento programado
+429,895,44,critical,resolved,2026-09-25 10:36:44,operator-4,2026-09-25 12:08:44,operator-3,2026-09-25 14:55:44,Chofer volvio a la ruta
+430,900,7,critical,resolved,2026-09-25 11:17:41,operator-6,2026-09-25 11:43:41,operator-4,2026-09-25 12:07:41,Chofer volvio a la ruta
+431,901,44,medium,resolved,2026-09-25 18:08:02,operator-1,2026-09-25 18:21:02,operator-7,2026-09-25 20:50:02,Mantenimiento programado
+432,902,11,critical,resolved,2026-09-25 16:36:30,operator-5,2026-09-25 16:53:30,operator-8,2026-09-25 18:18:30,Chofer confirmo todo OK
+433,903,14,low,resolved,2026-09-25 16:48:11,operator-4,2026-09-25 16:57:11,operator-2,2026-09-25 18:14:11,Chofer volvio a la ruta
+434,904,31,high,acknowledged,2026-09-25 15:22:08,operator-8,2026-09-25 15:47:08,,,
+435,906,47,low,acknowledged,2026-09-25 09:32:30,operator-7,2026-09-25 10:07:30,,,
+436,908,3,critical,acknowledged,2026-09-25 10:16:25,operator-8,2026-09-25 10:30:25,,,
+437,910,41,high,resolved,2026-09-25 11:18:52,operator-5,2026-09-25 11:47:52,operator-8,2026-09-25 12:48:52,Chofer volvio a la ruta
+438,913,5,medium,pending,2026-09-25 10:07:12,,,,,
+439,914,24,high,resolved,2026-09-25 13:10:11,operator-3,2026-09-25 13:22:11,operator-2,2026-09-25 15:34:11,Chofer confirmo todo OK
+440,915,34,low,acknowledged,2026-09-25 19:09:18,operator-2,2026-09-25 20:06:18,,,
+441,918,19,high,resolved,2026-09-25 17:34:39,operator-5,2026-09-25 17:52:39,operator-8,2026-09-25 20:03:39,Reporte generado
+442,921,31,low,resolved,2026-09-26 13:45:32,operator-8,2026-09-26 14:09:32,operator-6,2026-09-26 16:57:32,Chofer confirmo todo OK
+443,924,13,low,resolved,2026-09-26 11:20:10,operator-7,2026-09-27 07:20:10,operator-1,2026-09-27 07:47:10,Chofer confirmo todo OK
+444,927,21,high,resolved,2026-09-26 07:40:51,operator-2,2026-09-26 07:53:51,operator-4,2026-09-26 08:08:51,Falsa alarma
+445,936,33,medium,resolved,2026-09-26 12:03:09,operator-6,2026-09-26 12:17:09,operator-4,2026-09-26 12:42:09,Chofer volvio a la ruta
+446,940,12,low,resolved,2026-09-26 08:46:23,operator-6,2026-09-26 09:01:23,operator-2,2026-09-26 12:47:23,Falsa alarma
+447,941,18,low,acknowledged,2026-09-26 14:37:51,operator-8,2026-09-26 14:50:51,,,
+448,942,43,critical,resolved,2026-09-26 07:09:06,operator-7,2026-09-26 07:29:06,operator-2,2026-09-26 11:19:06,Chofer volvio a la ruta
+449,944,7,medium,acknowledged,2026-09-26 10:32:23,operator-5,2026-09-26 10:35:23,,,
+450,946,10,high,resolved,2026-09-26 14:09:56,operator-8,2026-09-26 14:15:56,operator-8,2026-09-26 16:10:56,Chofer confirmo todo OK
+451,947,17,low,resolved,2026-09-26 19:59:23,operator-2,2026-09-26 20:13:23,operator-4,2026-09-26 21:34:23,Chofer volvio a la ruta
+452,948,16,low,pending,2026-09-26 21:14:39,,,,,
+453,952,34,medium,resolved,2026-09-26 13:49:28,operator-1,2026-09-26 14:41:28,operator-6,2026-09-26 14:59:28,Enviada patrulla
+454,956,1,low,resolved,2026-09-26 01:16:29,operator-1,2026-09-27 07:16:29,operator-7,2026-09-27 08:21:29,Reporte generado
+455,957,2,medium,acknowledged,2026-09-26 10:43:53,operator-2,2026-09-26 10:51:53,,,
+456,958,34,low,resolved,2026-09-27 15:41:25,operator-8,2026-09-27 16:03:25,operator-8,2026-09-27 16:44:25,Chofer confirmo todo OK
+457,959,35,low,acknowledged,2026-09-27 16:45:45,operator-5,2026-09-27 17:02:45,,,
+458,963,49,high,acknowledged,2026-09-27 06:42:51,operator-5,2026-09-27 06:59:51,,,
+459,965,7,low,acknowledged,2026-09-27 13:43:54,operator-1,2026-09-27 14:56:54,,,
+460,966,8,critical,resolved,2026-09-27 14:59:21,operator-4,2026-09-27 15:03:21,operator-5,2026-09-27 15:49:21,Reporte generado
+461,967,48,high,resolved,2026-09-27 09:01:09,operator-7,2026-09-27 10:50:09,operator-6,2026-09-27 13:58:09,Chofer volvio a la ruta
+462,968,50,critical,resolved,2026-09-27 07:33:38,operator-8,2026-09-27 07:46:38,operator-7,2026-09-27 08:09:38,Mantenimiento programado
+463,970,32,high,acknowledged,2026-09-27 10:48:10,operator-4,2026-09-27 11:16:10,,,
+464,972,18,low,resolved,2026-09-27 16:18:03,operator-2,2026-09-27 16:34:03,operator-2,2026-09-27 17:29:03,Enviada patrulla
+465,978,43,medium,resolved,2026-09-27 15:55:29,operator-8,2026-09-27 16:18:29,operator-1,2026-09-27 19:11:29,Chofer volvio a la ruta
+466,979,47,low,resolved,2026-09-27 08:32:09,operator-5,2026-09-27 08:39:09,operator-6,2026-09-27 10:07:09,Falsa alarma
+467,980,18,high,pending,2026-09-27 07:11:10,,,,,
+468,981,13,low,resolved,2026-09-27 06:32:59,operator-1,2026-09-27 06:50:59,operator-5,2026-09-27 08:47:59,Chofer confirmo todo OK
+469,983,44,low,resolved,2026-09-27 09:52:54,operator-7,2026-09-27 10:18:54,operator-5,2026-09-27 12:46:54,Enviada patrulla
+470,986,44,medium,resolved,2026-09-27 13:36:45,operator-3,2026-09-27 14:01:45,operator-7,2026-09-27 14:53:45,Enviada patrulla
+471,987,45,critical,resolved,2026-09-27 11:10:44,operator-4,2026-09-27 11:33:44,operator-6,2026-09-27 13:43:44,Mantenimiento programado
+472,990,6,critical,acknowledged,2026-09-27 08:02:37,operator-7,2026-09-27 08:19:37,,,
+473,992,23,medium,resolved,2026-09-27 08:44:43,operator-4,2026-09-28 04:44:43,operator-2,2026-09-28 04:58:43,Falsa alarma
+474,993,31,medium,resolved,2026-09-28 05:27:38,operator-5,2026-09-28 05:29:38,operator-3,2026-09-28 05:58:38,Falsa alarma
+475,995,23,low,resolved,2026-09-28 06:35:15,operator-1,2026-09-28 07:01:15,operator-5,2026-09-28 09:37:15,Mantenimiento programado
+476,1000,4,high,resolved,2026-09-28 14:04:09,operator-3,2026-09-28 14:11:09,operator-5,2026-09-28 17:47:09,Chofer confirmo todo OK
+477,1002,37,low,acknowledged,2026-09-28 15:36:25,operator-8,2026-09-28 20:36:25,,,
+478,1004,46,critical,resolved,2026-09-28 09:54:46,operator-7,2026-09-28 10:23:46,operator-2,2026-09-28 11:42:46,Reporte generado
+479,1005,27,high,resolved,2026-09-28 08:55:03,operator-8,2026-09-28 10:43:03,operator-4,2026-09-28 13:27:03,Reporte generado
+480,1007,13,critical,acknowledged,2026-09-28 05:43:53,operator-4,2026-09-28 05:51:53,,,
+481,1010,38,high,resolved,2026-09-28 05:28:41,operator-7,2026-09-28 05:53:41,operator-3,2026-09-28 08:16:41,Mantenimiento programado
+482,1013,48,low,pending,2026-09-28 15:06:08,,,,,
+483,1014,19,low,resolved,2026-09-28 10:38:40,operator-6,2026-09-28 10:47:40,operator-8,2026-09-28 11:06:40,Reporte generado
+484,1015,9,medium,resolved,2026-09-28 09:37:41,operator-6,2026-09-29 01:37:41,operator-2,2026-09-29 02:21:41,Enviada patrulla
+485,1017,29,low,pending,2026-09-28 15:46:53,,,,,
+486,1018,19,medium,resolved,2026-09-28 03:36:38,operator-3,2026-09-28 04:43:38,operator-6,2026-09-28 07:25:38,Chofer volvio a la ruta
+487,1020,4,critical,resolved,2026-09-28 14:13:04,operator-2,2026-09-28 14:20:04,operator-1,2026-09-28 18:19:04,Chofer confirmo todo OK
+488,1021,1,high,resolved,2026-09-28 15:32:29,operator-7,2026-09-28 15:58:29,operator-4,2026-09-28 18:01:29,Reporte generado
+489,1023,8,medium,pending,2026-09-28 10:04:21,,,,,
+490,1024,37,high,resolved,2026-09-28 15:59:29,operator-4,2026-09-28 16:26:29,operator-1,2026-09-28 17:31:29,Mantenimiento programado
+491,1025,44,critical,resolved,2026-09-28 12:07:06,operator-5,2026-09-28 12:14:06,operator-7,2026-09-28 12:59:06,Chofer volvio a la ruta
+492,1026,6,medium,resolved,2026-09-28 15:54:06,operator-8,2026-09-28 16:13:06,operator-4,2026-09-28 18:30:06,Chofer confirmo todo OK
+493,1028,27,critical,acknowledged,2026-09-28 09:44:55,operator-7,2026-09-28 10:03:55,,,
+494,1030,12,critical,resolved,2026-09-28 07:46:02,operator-6,2026-09-28 07:55:02,operator-3,2026-09-28 10:05:02,Mantenimiento programado
+495,1031,21,high,resolved,2026-09-28 02:33:27,operator-3,2026-09-28 02:59:27,operator-7,2026-09-28 06:35:27,Reporte generado
+496,1033,16,critical,resolved,2026-09-28 19:37:47,operator-5,2026-09-28 20:00:47,operator-4,2026-09-28 23:45:47,Enviada patrulla
+497,1035,50,critical,resolved,2026-09-28 14:07:10,operator-7,2026-09-28 14:27:10,operator-3,2026-09-28 16:28:10,Reporte generado
+498,1039,13,low,pending,2026-09-28 17:09:25,,,,,
+499,1040,17,medium,resolved,2026-09-28 12:45:27,operator-8,2026-09-28 13:11:27,operator-4,2026-09-28 16:32:27,Mantenimiento programado
+500,1043,13,low,pending,2026-09-28 12:31:39,,,,,
+501,1048,42,critical,resolved,2026-09-29 11:58:09,operator-8,2026-09-29 12:18:09,operator-3,2026-09-29 14:24:09,Falsa alarma
+502,1049,47,low,resolved,2026-09-29 10:53:55,operator-2,2026-09-29 12:49:55,operator-6,2026-09-29 16:12:55,Falsa alarma
+503,1050,4,low,resolved,2026-09-29 13:49:07,operator-8,2026-09-29 13:55:07,operator-6,2026-09-29 17:23:07,Reporte generado
+504,1051,2,high,acknowledged,2026-09-29 14:47:36,operator-8,2026-09-29 16:35:36,,,
+505,1052,26,high,resolved,2026-09-29 16:26:14,operator-1,2026-09-29 16:45:14,operator-6,2026-09-29 20:44:14,Chofer volvio a la ruta
+506,1053,38,low,acknowledged,2026-09-29 10:44:25,operator-1,2026-09-29 11:05:25,,,
+507,1054,32,critical,resolved,2026-09-29 10:33:41,operator-1,2026-09-29 11:22:41,operator-6,2026-09-29 13:39:41,Chofer volvio a la ruta
+508,1055,4,critical,resolved,2026-09-29 11:39:11,operator-2,2026-09-29 12:00:11,operator-6,2026-09-29 13:39:11,Enviada patrulla
+509,1058,5,medium,acknowledged,2026-09-29 11:25:03,operator-6,2026-09-29 12:27:03,,,
+510,1060,29,medium,resolved,2026-09-29 07:40:32,operator-5,2026-09-29 07:51:32,operator-2,2026-09-29 09:12:32,Falsa alarma
+511,1066,40,critical,resolved,2026-09-29 12:52:35,operator-2,2026-09-29 13:11:35,operator-7,2026-09-29 14:42:35,Enviada patrulla
+512,1067,38,medium,resolved,2026-09-29 13:28:54,operator-7,2026-09-29 13:51:54,operator-6,2026-09-29 16:34:54,Reporte generado
+513,1068,31,low,acknowledged,2026-09-29 09:04:56,operator-2,2026-09-29 09:34:56,,,
+514,1070,32,medium,resolved,2026-09-29 11:02:48,operator-2,2026-09-29 11:05:48,operator-8,2026-09-29 11:31:48,Falsa alarma
+515,1073,39,critical,acknowledged,2026-09-29 11:31:45,operator-6,2026-09-29 11:41:45,,,
+516,1074,23,low,acknowledged,2026-09-29 10:36:01,operator-7,2026-09-29 12:20:01,,,
+517,1075,26,high,resolved,2026-09-29 04:14:50,operator-5,2026-09-29 04:33:50,operator-6,2026-09-29 04:57:50,Falsa alarma
+518,1076,19,low,resolved,2026-09-29 11:41:09,operator-4,2026-09-29 11:44:09,operator-2,2026-09-29 15:04:09,Enviada patrulla
+519,1077,45,low,resolved,2026-09-29 15:56:28,operator-6,2026-09-29 16:15:28,operator-7,2026-09-29 19:35:28,Mantenimiento programado
+520,1078,28,critical,resolved,2026-09-29 09:41:50,operator-4,2026-09-29 09:43:50,operator-7,2026-09-29 12:12:50,Mantenimiento programado
+521,1079,47,critical,resolved,2026-09-29 17:33:41,operator-8,2026-09-29 18:03:41,operator-1,2026-09-29 20:57:41,Reporte generado
+522,1081,25,medium,resolved,2026-09-29 10:16:55,operator-7,2026-09-29 10:28:55,operator-3,2026-09-29 12:15:55,Falsa alarma
+523,1082,37,low,acknowledged,2026-09-29 14:28:17,operator-5,2026-09-29 14:30:17,,,
+524,1085,47,low,acknowledged,2026-09-30 19:24:49,operator-4,2026-09-30 19:54:49,,,
+525,1087,15,medium,resolved,2026-09-30 11:48:13,operator-1,2026-09-30 13:13:13,operator-6,2026-09-30 16:59:13,Chofer volvio a la ruta
+526,1092,3,critical,resolved,2026-09-30 20:27:55,operator-4,2026-09-30 20:57:55,operator-8,2026-10-01 00:38:55,Enviada patrulla
+527,1094,27,medium,pending,2026-09-30 16:13:35,,,,,
+528,1097,48,high,resolved,2026-09-30 20:24:38,operator-2,2026-09-30 20:30:38,operator-7,2026-09-30 23:37:38,Chofer volvio a la ruta
+529,1099,46,low,resolved,2026-09-30 22:11:43,operator-2,2026-09-30 22:28:43,operator-5,2026-10-01 01:53:43,Falsa alarma
+530,1102,46,low,resolved,2026-09-30 12:01:04,operator-3,2026-09-30 12:04:04,operator-7,2026-09-30 14:05:04,Reporte generado
+531,1103,4,low,resolved,2026-09-30 08:15:59,operator-2,2026-10-01 21:15:59,operator-4,2026-10-02 00:45:59,Falsa alarma
+532,1104,21,medium,resolved,2026-09-30 12:38:41,operator-4,2026-09-30 12:45:41,operator-1,2026-09-30 15:00:41,Falsa alarma
+533,1106,20,low,resolved,2026-09-30 15:09:56,operator-5,2026-09-30 15:25:56,operator-3,2026-09-30 18:17:56,Mantenimiento programado
+534,1108,13,high,resolved,2026-09-30 14:41:45,operator-6,2026-09-30 15:06:45,operator-1,2026-09-30 17:37:45,Chofer volvio a la ruta
+535,1109,29,medium,pending,2026-09-30 11:21:21,,,,,
+536,1110,50,high,pending,2026-09-30 11:58:54,,,,,
+537,1112,17,high,resolved,2026-09-30 23:48:53,operator-2,2026-10-01 00:24:53,operator-6,2026-10-01 04:12:53,Mantenimiento programado
+538,1113,28,high,resolved,2026-09-30 11:04:41,operator-1,2026-09-30 11:26:41,operator-8,2026-09-30 13:39:41,Enviada patrulla
+539,1116,13,low,acknowledged,2026-09-30 05:55:58,operator-2,2026-09-30 07:31:58,,,
+540,1117,6,critical,pending,2026-09-01 21:42:00,,,,,
+541,1118,20,critical,resolved,2026-09-13 06:57:00,operator-6,2026-09-13 07:18:00,operator-2,2026-09-13 08:32:00,Chofer confirmo todo OK
+542,1119,38,critical,acknowledged,2026-09-24 10:20:00,operator-7,2026-09-24 10:33:00,,,
+543,1120,44,critical,resolved,2026-09-07 16:59:00,operator-5,2026-09-07 17:12:00,operator-6,2026-09-07 21:01:00,Reporte generado
+544,1121,9,critical,resolved,2026-09-27 20:33:00,operator-7,2026-09-27 22:06:00,operator-6,2026-09-28 00:06:00,Enviada patrulla
+545,1122,31,critical,resolved,2026-09-18 21:30:00,operator-4,2026-09-18 21:53:00,operator-5,2026-09-18 23:13:00,Falsa alarma
+546,1123,15,critical,acknowledged,2026-09-05 15:30:00,operator-7,2026-09-05 15:44:00,,,
+547,1124,13,critical,resolved,2026-09-04 20:17:00,operator-7,2026-09-04 20:39:00,operator-5,2026-09-04 21:13:00,Chofer confirmo todo OK
+548,1125,35,critical,resolved,2026-09-05 11:26:00,operator-1,2026-09-05 11:45:00,operator-6,2026-09-05 14:43:00,Falsa alarma
+549,1126,50,critical,resolved,2026-09-21 19:21:00,operator-4,2026-09-21 19:44:00,operator-7,2026-09-21 21:22:00,Chofer volvio a la ruta
+550,1127,25,critical,acknowledged,2026-09-22 21:23:00,operator-5,2026-09-22 21:41:00,,,
+551,1128,17,critical,resolved,2026-09-25 16:43:00,operator-4,2026-09-27 06:43:00,operator-3,2026-09-27 08:47:00,Reporte generado
+552,1129,20,critical,resolved,2026-09-25 22:48:00,operator-7,2026-09-25 23:09:00,operator-3,2026-09-26 01:41:00,Falsa alarma
+553,1130,29,critical,resolved,2026-09-20 17:39:00,operator-5,2026-09-20 18:07:00,operator-4,2026-09-20 21:06:00,Chofer volvio a la ruta
+554,1131,20,critical,resolved,2026-09-22 11:11:00,operator-1,2026-09-22 11:22:00,operator-8,2026-09-22 13:47:00,Mantenimiento programado
+555,1132,29,critical,acknowledged,2026-09-09 07:21:00,operator-3,2026-09-09 07:38:00,,,
+556,1133,26,critical,resolved,2026-09-28 17:32:00,operator-6,2026-09-28 17:47:00,operator-8,2026-09-28 19:49:00,Enviada patrulla
+557,1134,43,critical,resolved,2026-09-20 06:04:00,operator-5,2026-09-20 06:13:00,operator-3,2026-09-20 07:30:00,Mantenimiento programado
+558,1135,25,critical,resolved,2026-09-15 11:53:00,operator-2,2026-09-15 12:05:00,operator-3,2026-09-15 14:44:00,Mantenimiento programado
+559,1136,33,critical,resolved,2026-09-08 16:57:00,operator-5,2026-09-08 17:08:00,operator-2,2026-09-08 17:19:00,Chofer confirmo todo OK
+560,1137,29,critical,resolved,2026-09-17 08:54:00,operator-7,2026-09-17 09:22:00,operator-2,2026-09-17 10:36:00,Mantenimiento programado
+561,1138,15,critical,pending,2026-09-17 14:41:00,,,,,
+562,1139,2,critical,acknowledged,2026-09-08 10:52:00,operator-6,2026-09-08 11:20:00,,,
+563,1140,46,critical,resolved,2026-09-15 13:35:00,operator-7,2026-09-15 14:18:00,operator-5,2026-09-15 17:23:00,Chofer volvio a la ruta
+564,1141,12,critical,resolved,2026-09-28 14:03:00,operator-5,2026-09-28 14:33:00,operator-2,2026-09-28 14:44:00,Falsa alarma

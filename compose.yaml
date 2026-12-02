@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: flota_postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: MarcoVelarde
+      POSTGRES_PASSWORD: Mithrandir97
+      POSTGRES_DB: flota_db
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
